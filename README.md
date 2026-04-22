@@ -22,6 +22,7 @@ O projeto é uma migração da versão original em C (`logicaSuperTrunfo.c`), re
 ## Estrutura do Projeto
 
 ```
+cpp/
 ├── Carta.h           # Declaração da classe Carta
 ├── Carta.cpp         # Leitura, exibição e getters dos dados da carta
 ├── Atributo.h        # Struct Atributo (nome + valores para comparação)
@@ -39,6 +40,7 @@ O projeto é uma migração da versão original em C (`logicaSuperTrunfo.c`), re
 Necessário: compilador `g++` com suporte a C++11 ou superior.
 
 ```bash
+cd cpp
 g++ main.cpp Carta.cpp Comparador.cpp Utils.cpp -o superTrunfo
 ```
 
